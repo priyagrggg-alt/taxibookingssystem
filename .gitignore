@@ -5,10 +5,7 @@ __pycache__/
 ~$*
 .env
 
-# Only the source code goes to GitHub
+# Word drafts and report screenshots are not part of the repository
 *.docx
 *.pdf
-README.md
-diagrams/
-test_evidence/
 report_screenshots/
